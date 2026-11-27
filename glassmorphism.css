@@ -1,0 +1,32 @@
+.glass-main {
+        border-radius:10px;
+        background-color:#0000000;
+        backdrop-filter: blur(10px);
+        border-top:solid #ffffff50 1px;
+        border-left:solid #ffffff50 1px;
+        box-shadow:#00000010 3px 3px 3px;
+        transition-duration:0.4s;
+    }
+    
+    .glass-main:hover {
+        backdrop-filter: blur(20px);
+        transform:translateY(-3px);
+    }
+    
+    button {
+        border-radius:10px;
+        background-color:#00000000;
+        padding:8px;
+        border:none;
+        backdrop-filter: blur(10px);
+        border-top:solid #ffffff50 1px;
+        border-left:solid #ffffff50 1px;
+        box-shadow:#00000010 3px 3px 3px;
+        transition-duration:0.4s;
+        color:white;
+    }
+    
+    button:hover {
+        padding:10px;
+        backdrop-filter: blur(20px);
+    }
